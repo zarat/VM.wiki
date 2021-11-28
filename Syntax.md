@@ -2,8 +2,8 @@ The syntax follows the Intel rules where you write the destination first followe
 
 ```Assembly
 instruction  
- |  destination  
- |    |    source
+ |  destination register 
+ |    |    source register or value
  |    |    |
  |    |    |
 mov  ax   bx
