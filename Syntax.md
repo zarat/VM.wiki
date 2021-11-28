@@ -6,7 +6,7 @@ The command `add ax bx` would add ax and bx and stores the result in ax.
 
 The commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value at top of the stack is .. than the value at index 1. 
 
-<pre>
+<code>
 push 1
 push 2 <-- top of the stack
 gt <-- true
@@ -14,4 +14,4 @@ gt <-- true
 push 1
 push 2 <-- top of the stack
 geq <-- true
-</pre>
+</code>
