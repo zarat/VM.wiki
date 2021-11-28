@@ -1,1 +1,1 @@
-Welcome to the vm wiki!
+The vm has 14 registers, AX - DX and R1 - R10.
