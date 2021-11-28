@@ -13,10 +13,7 @@ The commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value at top of the st
 
 ```Assembly
 push 1
-push 2 ; top of the stack
-gt     ; true
-
-push 1
-push 2 ; top of the stack
-geq    ; true
+push 2    ; top of the stack
+gt        ; 2 > 1 -> true
+jz label  ; 'gt' resolve to true so jz will fire
 ```
