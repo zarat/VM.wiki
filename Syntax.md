@@ -7,6 +7,7 @@ instruction
  |    |    |
  |    |    |
 mov  ax   bx
+mov  cx   3
 ```
 The commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value at top of the stack is .. than the value at index 1. 
 
