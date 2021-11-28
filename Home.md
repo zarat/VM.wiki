@@ -1,4 +1,4 @@
-The vm has 14 registers, AX - DX and R1 - R10. The syntax follows the Intel rules where you write the destination first followed by the src or an immidiate value. `instr dst src`
+Currently a total of 14 registers, AX - DX and R1 - R10 are available. The syntax follows the Intel rules where you write the destination first followed by the src or an immidiate value. `instr dst src`
 
 ```Assembly
 instruction  
