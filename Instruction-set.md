@@ -25,13 +25,13 @@
 * PRINTC -> print the value on top of the stack to screen as character.
 * READ -> read from stdin into memory. The memory location has to be on top of the stack.
 * WRITE -> write a memory location to screen as string. The memory location has to be on top of the stack.
-* PUTS -> store a string from the stack into memory. The string (in reverse order), the length and the location has to be on top of the stack.
-* GETS -> get a string from memory onto the stack. The location has to be on the stack
-* READC -> read a character from stdin
-* CMP -> (alpha) compare 2 memory locations, Both locations has to be on top of the stack.
-* PRC -> (alpha)
+* PUTS -> store the stack into memory. Data, length and location has to be on top of the stack.
+* GETS -> get data from memory onto the stack. The location has to be on the stack
+* READC -> (testing) read a character from stdin
+* CMP -> (testing) compare 2 memory locations, Both locations has to be on top of the stack.
+* PRC -> (testing) execute a system command and store the result in memory.
 * SI -> store the current stack index into a register.
 * INC -> increment a register.
 * DEC -> decrement a register.
 * CALL -> call a label. The return address will get stored for the next call to return.
-* INT -> (alpha) interrupt call
+* INT -> (testing) interrupt call
