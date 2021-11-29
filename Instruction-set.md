@@ -1,39 +1,40 @@
-<pre>
-MOV             move an immediate value or a register into another register. The src register will be deleted.
-PUSH            push a register onto the stack. The register will be deleted.
-POP             pop a value off the stack into a register and decrease the stack pointer.
-LDR             load a register onto the stack. The register will not be deleted.
-STR             pop a value off the stack into a register and decrease the stack pointer. The register will not be deleted.
-LDM             load a value from memory onto the stack. location and position has to be on the stack.
-STM             pop a value off the stack into memory. value, location and position has to be on the stack.
-LDMR            load a range of values from memory onto the stack. location and position has to be on the stack.
-STMR            store a range of values from the stack into memory. location, start and end has to be on the stack.
-ADD             add a register or value to source register. (src - dest)
-SUB             subtract a register or value from src register. (src - dest)
-MUL             multiply a register or a value times source register. (src - dest)
-DIV             divide a register or a value from src register. (src - dest)
-MOD             get the modulo of the source register using another register or a value. (src - dest)
-EQ              check if the top two values on the stack are equal
-LT              check if the value on top of the stack is lower than the value at stack index -1.
-GT              check if the value on top of the stack is greater than the value at stack index -1.
-LEQ             check if the value on top of the stack is lower or equal than the value at stack index -1.
-GEQ             check if the value on top of the stack is greater or equal than the value at stack index -1.
-JMP             jump to a label. No return address will get stored.
-JZ              jump to a label if the zeroflag is set to true. No return address will get stored.
-JNZ             jump to a label if the zeroflag is set to false. No return address will get stored.
-RET             jump to the last storet return address.
-PRINT           print the value on top of the stack to screen as integer.
-PRINTC          print the value on top of the stack to screen as character.
-READ            read from stdin into memory. The memory location has to be on top of the stack.
-WRITE           write a memory location to screen as string. The memory location has to be on top of the stack.
-PUTS            store the stack into memory. Data, length and location has to be on top of the stack.
-GETS            get data from memory onto the stack. The location has to be on the stack
-READC           (testing) read a character from stdin
-CMP             (testing) compare 2 memory locations, Both locations has to be on top of the stack.
-PRC             (testing) execute a system command and store the result in memory.
-SI              store the current stack index into a register.
-INC             increment a register.
-DEC             decrement a register.
-CALL            call a label. The return address will get stored for the next call to return.
-INT             (testing) interrupt call
-</pre>
+
+| Command | Description |
+| ------- | ----------- |
+| MOV | move an immediate value or a register into another register. The src register will be deleted. |
+| PUSH | push a register onto the stack. The register will be deleted. |
+| POP | pop a value off the stack into a register and decrease the stack pointer. |
+| LDR | load a register onto the stack. The register will not be deleted.| 
+| STR | pop a value off the stack into a register and decrease the stack pointer. The register will not be deleted.| 
+| LDM | load a value from memory onto the stack. location and position has to be on the stack.| 
+| STM | pop a value off the stack into memory. value, location and position has to be on the stack.| 
+| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| 
+| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| 
+| ADD | add a register or value to source register. (src - dest)| 
+| SUB | subtract a register or value from src register. (src - dest)| 
+| MUL | multiply a register or a value times source register. (src - dest)| 
+| DIV | divide a register or a value from src register. (src - dest)| 
+| MOD | get the modulo of the source register using another register or a value. (src - dest)| 
+| EQ | check if the top two values on the stack are equal| 
+| LT| check if the value on top of the stack is lower than the value at stack index -1.| 
+| GT | check if the value on top of the stack is greater than the value at stack index -1.| 
+| LEQ | check if the value on top of the stack is lower or equal than the value at stack index -1.| 
+| GEQ | check if the value on top of the stack is greater or equal than the value at stack index -1.| 
+| JMP | jump to a label. No return address will get stored.| 
+| JZ | jump to a label if the zeroflag is set to true. No return address will get stored.| 
+| JNZ | jump to a label if the zeroflag is set to false. No return address will get stored.| 
+| RET | jump to the last storet return address.| 
+| PRINT | print the value on top of the stack to screen as integer.| 
+| PRINTC | print the value on top of the stack to screen as character.| 
+| READ | read from stdin into memory. The memory location has to be on top of the stack.| 
+| WRITE | write a memory location to screen as string. The memory location has to be on top of the stack.| 
+| PUTS | store the stack into memory. Data, length and location has to be on top of the stack.| 
+| GETS | get data from memory onto the stack. The location has to be on the stack| 
+| READC | (testing) read a character from stdin| 
+| CMP | (testing) compare 2 memory locations, Both locations has to be on top of the stack.| 
+| PRC | (testing) execute a system command and store the result in memory.| 
+| SI | store the current stack index into a register.| 
+| INC | increment a register.| 
+| DEC | decrement a register.| 
+| CALL | call a label. The return address will get stored for the next call to return.| 
+| INT | (testing) interrupt call| 
