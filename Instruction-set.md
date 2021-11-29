@@ -16,21 +16,21 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | MUL | multiply a register or a value times source register. (src - dest)| 
 | DIV | divide a register or a value from src register. (src - dest)| 
 | MOD | get the modulo of the source register using another register or a value. (src - dest)| 
-| EQ | check if the top two values on the stack are equal| 
-| LT| check if the value on top of the stack is lower than the value at stack index -1.| 
-| GT | check if the value on top of the stack is greater than the value at stack index -1.| 
-| LEQ | check if the value on top of the stack is lower or equal than the value at stack index -1.| 
-| GEQ | check if the value on top of the stack is greater or equal than the value at stack index -1.| 
+| EQ | check if the top two values on the stack are equal. The 2 values will get dropped.| 
+| LT| check if the value on top of the stack is lower than the value at stack index -1. The 2 values will get dropped.| 
+| GT | check if the value on top of the stack is greater than the value at stack index -1. The 2 values will get dropped.| 
+| LEQ | check if the value on top of the stack is lower or equal than the value at stack index -1. The 2 values will get dropped.| 
+| GEQ | check if the value on top of the stack is greater or equal than the value at stack index -1. The 2 values will get dropped.| 
 | JMP | jump to a label. No return address will get stored.| 
 | JZ | jump to a label if the zeroflag is set to true. No return address will get stored.| 
 | JNZ | jump to a label if the zeroflag is set to false. No return address will get stored.| 
 | RET | jump to the last storet return address.| 
-| PRINT | print the value on top of the stack to screen as integer.| 
-| PRINTC | print the value on top of the stack to screen as character.| 
+| PRINT | print the value on top of the stack to screen as integer. The value will get dropped.| 
+| PRINTC | print the value on top of the stack to screen as character. The value will get dropped.| 
 | READ | read from stdin into memory. The memory location has to be on top of the stack.| 
 | WRITE | write a memory location to screen as string. The memory location has to be on top of the stack.| 
 | PUTS | store the stack into memory. Data, length and location has to be on top of the stack.| 
-| GETS | get data from memory onto the stack. The location has to be on the stack| 
+| GETS | get data from memory onto the stack. The location has to be on the stack.| 
 | READC | read a character from stdin| 
 | CMP | (testing) compare 2 memory locations, Both locations has to be on top of the stack.| 
 | PRC | (testing) execute a system command and store the result in memory.| 
