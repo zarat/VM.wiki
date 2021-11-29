@@ -1,4 +1,4 @@
-```
+<pre>
 MOV             move an immediate value or a register into another register. The src register will be deleted.
 PUSH            push a register onto the stack. The register will be deleted.
 POP             pop a value off the stack into a register and decrease the stack pointer.
@@ -36,4 +36,4 @@ INC             increment a register.
 DEC             decrement a register.
 CALL            call a label. The return address will get stored for the next call to return.
 INT             (testing) interrupt call
-```
+</pre>
