@@ -29,7 +29,7 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | PRINTC | print the value on top of the stack to screen as character. The value will get dropped.| 
 | READ | read a line from stdin into memory. The memory location has to be on top of the stack. A `0x00` will be appended to mark the end. | 
 | WRITE | write a memory location to screen as string. The memory location has to be on top of the stack.| 
-| PUTS | store the stack into memory. Data, length and location has to be on top of the stack.| 
+| PUTS | store the stack into memory. Data (in reverse order), length and location has to be on top of the stack.| 
 | GETS | get data from memory onto the stack. The location has to be on the stack. The first position of the data will be on top of the stack.| 
 | READC | read a character from stdin| 
 | CMP | (testing) compare 2 memory locations, Both locations has to be on top of the stack.| 
