@@ -1,16 +1,16 @@
 Remember: The syntax follows the Intel rules where you write the destination first followed by the src or an immidiate value. `instruction destination source`
 
-| Command | Description |
-| ------- | ----------- |
+| Command | Description | Status |
+| ------- | ----------- | ------ |
 | MOV | move an immediate value or a register into another register. The src register will be deleted. |
 | PUSH | push a register onto the stack. The register will be deleted. |
 | POP | pop a value off the stack into a register and decrease the stack pointer. |
 | LDR | load a register onto the stack. The register will not be deleted.| 
 | STR | pop a value off the stack into a register and decrease the stack pointer. The register will not be deleted.| 
-| LDM | load a value from memory onto the stack. location and position has to be on the stack.| 
-| STM | pop a value off the stack into memory. value, location and position has to be on the stack.| 
-| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| 
-| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| 
+| LDM | load a value from memory onto the stack. location and position has to be on the stack.| Testing |
+| STM | pop a value off the stack into memory. value, location and position has to be on the stack.| Testing |
+| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| Testing |
+| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| Testing |
 | ADD | add a register or value to source register. (src - dest)| 
 | SUB | subtract a register or value from src register. (src - dest)| 
 | MUL | multiply a register or a value times source register. (src - dest)| 
@@ -32,10 +32,10 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | PUTS | store the stack into memory. Data (in reverse order), length and location has to be on top of the stack. The top of the stack will be on position 1 in memory.| 
 | GETS | get data from memory onto the stack. The location has to be on the stack. The first position of the data will be on top of the stack.| 
 | READC | read a character from stdin| 
-| CMP | (testing) compare 2 memory locations, Both locations has to be on top of the stack.| 
-| PRC | (testing) execute a system command and store the result in memory.| 
+| CMP | compare 2 memory locations, Both locations has to be on top of the stack.| Testing |
+| PRC | execute a system command and store the result in memory.| Testing |
 | SI | store the current stack index into a register.| 
 | INC | increment a register.| 
 | DEC | decrement a register.| 
 | CALL | call a label. The return address will get stored for the next call to return.| 
-| INT | (testing) interrupt call| 
+| INT | interrupt call| Testing |
