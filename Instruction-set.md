@@ -15,7 +15,7 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | SUB | subtract src register or value from dst register. | 
 | MUL | multiply dst register times src register or a value. | 
 | DIV | divide dst register by src register or a value. | 
-| MOD | get the modulo of dst register divided by the src register. | 
+| MOD | get the modulo of dst register divided by the src register into dst register. | 
 | EQ | check if the top two values on the stack are equal. The 2 values will get dropped.| 
 | LT| check if the value on top of the stack is lower than the value at stack index -1. The 2 values will get dropped.| 
 | GT | check if the value on top of the stack is greater than the value at stack index -1. The 2 values will get dropped.| 
