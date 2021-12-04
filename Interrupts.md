@@ -2,5 +2,5 @@ Interrupts are in testing mode.
 
 | Number | Description |
 | ------ | ----------- |
-| 1 | set RW_CHAR mode to read/write single bytes from/to memory. This mode is set by default. |
-| 2 | set RW_INT mode to read/write 4 bytes at a time from/to memory. |
+| 1 | set r/w mode to single bytes. This mode is set by default. See section memory for more information. |
+| 2 | set r/w mode to 4 bytes at a time. See section memory for more information. |
