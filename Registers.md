@@ -1,1 +1,1 @@
-Each register has a size of 32 bit (4 bytes).
+Currently there is a total of 14 registers. AX - DX and R1 - R10. Each register has a size of 32 bit (4 bytes).
