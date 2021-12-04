@@ -11,11 +11,11 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. | 
 | LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| Testing |
 | STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| Testing |
-| ADD | add a register or value to source register. (src - dest)| 
-| SUB | subtract a register or value from src register. (src - dest)| 
-| MUL | multiply a register or a value times source register. (src - dest)| 
-| DIV | divide a register or a value from src register. (src - dest)| 
-| MOD | get the modulo of the source register using another register or a value. (src - dest)| 
+| ADD | add a register or value into a register. | 
+| SUB | subtract a register or value from a register. | 
+| MUL | multiply a register or a value times a register. | 
+| DIV | divide a register or a value by a register. | 
+| MOD | get the modulo of a register divided by another register. | 
 | EQ | check if the top two values on the stack are equal. The 2 values will get dropped.| 
 | LT| check if the value on top of the stack is lower than the value at stack index -1. The 2 values will get dropped.| 
 | GT | check if the value on top of the stack is greater than the value at stack index -1. The 2 values will get dropped.| 
