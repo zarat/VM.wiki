@@ -12,4 +12,6 @@ So to store a single integer value (e.g 1984) you have to store it as 4 bytes.
 0        0        7        192
 ```
 
+Otherwise we will end up with only the last byte which is 192.
+
 If you want store integer values greater than 1 byte (255) it is very important to read the secion about memory and how to set the mode data is exchanged!
