@@ -1,3 +1,5 @@
+**This does not apply for values exchanged between registers and the stack!**
+
 When exchanging data with memory it will be read/written byte by byte. This is the default behavior. If you want to store `0x01 0x02 0x03` in memory you have to put the 3 values on the stack, put the length on the stack and put the location to store at on top of the stack.
 
 ``` Assembly
