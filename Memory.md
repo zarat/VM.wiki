@@ -18,7 +18,7 @@ After that the memory at location 1 have 3 bytes and look like
 00001: 0x01 0x02 0x03
 ```
 
-So if you want to store an integer you would get into trouble.
+So if you want to store an integer which is greater then 255 you would get into trouble.
 
 ``` Assembly
 push 1984
@@ -39,4 +39,16 @@ which is 192 and not 1984. This is because an integer needs 4 bytes in memory an
 00001: 0xc0 0x07 0x00 0x00
 ```
 
-So if you want to store an integer which has 4 bytes you would have to store each byte separately in the correct endian order. To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. More on that at section 'Interrupts' in the sidebar.
+So if you want to store an integer which has 4 bytes you would have to store each byte separately in the correct endian order. 
+
+``` Assembly
+push 0
+push 0
+push 7
+push 192
+push 4 ; length
+push 1 ; location
+puts
+```
+
+To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. More on that at section 'Interrupts' in the sidebar.
