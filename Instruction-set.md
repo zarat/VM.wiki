@@ -9,8 +9,8 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | STR | load the top of the stack into a register. The value will remain on top of the stack. | 
 | LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. |
 | STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. | 
-| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| Testing |
-| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| Testing |
+| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| In progress |
+| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| In progress |
 | ADD | add a register or value into a register. | 
 | SUB | subtract a register or value from a register. | 
 | MUL | multiply a register or a value times a register. | 
