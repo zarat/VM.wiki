@@ -1,1 +1,1 @@
-Currently there is a total of 14 registers. AX - DX and R1 - R10. Each register has a size of 32 bit (4 bytes). 
+Currently there is a total of 14 registers. AX - DX and R1 - R10. Each register has a size of 32 bit (4 bytes). If you want store integer values greater than 1 byte (255) not only in registers but also in memory it is very important to read the secion about memory!
