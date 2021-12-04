@@ -6,7 +6,7 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | PUSH | push a register onto the stack. The register will be deleted. |
 | POP | pop a value off the stack into a register and decrease the stack pointer. |
 | LDR | load a register onto the stack. The register will not be deleted.| 
-| STR | store the top of the stack into a register. The value will not be popped off the stack.| 
+| STR | store the top of the stack into a register. The value will remain on the stack.| 
 | LDM | load a value from memory onto the stack. location and position has to be on the stack.|
 | STM | pop a value off the stack into memory. value, location and position has to be on the stack.| 
 | LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| Testing |
