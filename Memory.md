@@ -1,1 +1,1 @@
-Some information on how memory works.
+When exchanging data with memory it will be read/written byte by byte. So if you want to store an integer structure which has 4 bytes you would have to store each byte separately in the correct endian order. To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. More on that at section 'Interrupts' in the sidebar.
