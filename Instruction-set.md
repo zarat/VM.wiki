@@ -7,7 +7,7 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | POP | pop a value off the stack into a register. The value will no longer be on top of the stack. |
 | LDR | load a register onto the stack. The value will remain in the register. | 
 | STR | load the top of the stack into a register. The value will remain on top of the stack. | 
-| LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. | Testing |
+| LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. See the menu interrupts for more information on read/write memory data. | Testing |
 | STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. | Testing |
 | LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| In progress |
 | STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| In progress |
