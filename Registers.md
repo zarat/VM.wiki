@@ -1,0 +1,1 @@
+Each register has a size of 32 bit (4 bytes).
