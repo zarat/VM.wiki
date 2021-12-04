@@ -7,8 +7,8 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | POP | pop a value off the stack into a register. The value will no longer be on top of the stack. |
 | LDR | load a register onto the stack. The value will remain in the register. | 
 | STR | load the top of the stack into a register. The value will remain on top of the stack. | 
-| LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. By default memory is read byte by byte. If you want to read an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the menu interrupts for more information on read memory data. | Testing |
-| STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. By default memory is written byte by byte. If you want to write an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the menu interrupts for more information on write memory data.| Testing |
+| LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. By default memory is read byte by byte. If you want to read an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts and memory for more information on read memory data. | Testing |
+| STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. By default memory is written byte by byte. If you want to write an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts or memory for more information on write memory data.| Testing |
 | LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| In progress |
 | STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| In progress |
 | ADD | add src register or value to dst register. | 
