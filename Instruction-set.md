@@ -7,8 +7,8 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | POP | pop a value off the stack into a register and decrease the stack pointer. |
 | LDR | load a register onto the stack. The register will not be deleted.| 
 | STR | pop a value off the stack into a register and decrease the stack pointer. The register will not be deleted.| 
-| LDM | load a value from memory onto the stack. location and position has to be on the stack.| Testing |
-| STM | pop a value off the stack into memory. value, location and position has to be on the stack.| Testing |
+| LDM | load a value from memory onto the stack. location and position has to be on the stack.|
+| STM | pop a value off the stack into memory. value, location and position has to be on the stack.| 
 | LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| Testing |
 | STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| Testing |
 | ADD | add a register or value to source register. (src - dest)| 
