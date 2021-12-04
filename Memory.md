@@ -51,4 +51,14 @@ push 1 ; location
 puts
 ```
 
-To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. More on that at section 'Interrupts' in the sidebar.
+To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. 
+
+``` Assembly
+int 2 ; interrupt 2 set r/w mode to 4 bytes.
+push 1984
+push 1 ; count
+push 1 ; location
+puts
+```
+
+More on that at section 'Interrupts' in the sidebar.
