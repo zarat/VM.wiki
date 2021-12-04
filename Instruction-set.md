@@ -2,7 +2,7 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 
 | Command | Description | Status |
 | ------- | ----------- | ------ |
-| MOV | move an immediate value or a register into another register. The src register will be deleted. |
+| MOV | move a value or a register into another register. The src register will be deleted. |
 | PUSH | push a register on top of the stack. The register will be set to 0. |
 | POP | pop a value off the stack into a register. The value will no longer be on top of the stack. |
 | LDR | load a register onto the stack. The value will remain in the register. | 
