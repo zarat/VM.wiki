@@ -1,1 +1,3 @@
-Currently there is a total of 14 registers. AX - DX and R1 - R10. Each register has a size of 32 bit (4 bytes). If you want store integer values greater than 1 byte (255) not only in registers but also in memory it is very important to read the secion about memory!
+Currently there is a total of 14 registers. AX - DX and R1 - R10. Each register has a size of 32 bit (4 bytes). If you want to store values in memory it is important to know that an integer number will take 4 bytes of memory! By default when you store a value in memory you store only 1 byte which an integer will not fit in. You can only store a value up to 255 into a byte of memory.
+
+If you want store integer values greater than 1 byte (255) it is very important to read the secion about memory and how to set the mode data is exchanged!
