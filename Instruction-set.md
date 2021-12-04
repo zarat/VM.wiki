@@ -3,12 +3,12 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | Command | Description | Status |
 | ------- | ----------- | ------ |
 | MOV | move an immediate value or a register into another register. The src register will be deleted. |
-| PUSH | push a register onto the stack. The register will be deleted. |
-| POP | pop a value off the stack into a register and decrease the stack pointer. |
-| LDR | load a register onto the stack. The register will not be deleted.| 
-| STR | store the top of the stack into a register. The value will remain on the stack.| 
-| LDM | load a value from memory onto the stack. location and position has to be on the stack.|
-| STM | pop a value off the stack into memory. value, location and position has to be on the stack.| 
+| PUSH | push a register on top of the stack. The register will be set to 0. |
+| POP | pop a value off the stack into a register. The value will no longer be on top of the stack. |
+| LDR | load a register onto the stack. The value will remain in the register. | 
+| STR | load the top of the stack into a register. The value will remain on top of the stack. | 
+| LDM | load a value from memory onto the stack. location and position has to be on the stack. |
+| STM | load the value on top of the stack into memory. value, location and position has to be on the stack. | 
 | LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| Testing |
 | STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| Testing |
 | ADD | add a register or value to source register. (src - dest)| 
