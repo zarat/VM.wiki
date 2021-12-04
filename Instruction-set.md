@@ -38,4 +38,4 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | INC | increment a register.| 
 | DEC | decrement a register.| 
 | CALL | call a label. The return address will get stored for the next call to return.| 
-| INT | interrupt call| Testing |
+| INT | interrupt call|
