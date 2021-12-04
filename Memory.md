@@ -61,5 +61,3 @@ push 1 ; location
 puts
 int 1 ; set r/w mode back to 1 byte
 ```
-
-More on that at section 'Interrupts' in the sidebar.
