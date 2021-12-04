@@ -1,0 +1,1 @@
+Each value on the stack has a size of 32 bit (4 byte).
