@@ -42,10 +42,10 @@ which is 192 and not 1984. This is because an integer needs 4 bytes in memory an
 So if you want to store an integer which has 4 bytes you would have to store each byte separately in the correct endian order. 
 
 ``` Assembly
-push 0
-push 0
-push 7
-push 192
+push 0x00
+push 0x00
+push 0x07
+push 0xc0
 push 4 ; length
 push 1 ; location
 puts
