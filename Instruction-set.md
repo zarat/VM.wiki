@@ -16,11 +16,11 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | MUL | multiply dst register times src register or a value. | 
 | DIV | divide dst register by src register or a value. | 
 | MOD | get the modulo of dst register divided by the src register into dst register. | 
-| EQ | check if the top two values on the stack are equal. The 2 values will get dropped.| 
-| LT| check if the value on top of the stack is lower than the value at stack index -1. The 2 values will get dropped.| 
-| GT | check if the value on top of the stack is greater than the value at stack index -1. The 2 values will get dropped.| 
-| LEQ | check if the value on top of the stack is lower or equal than the value at stack index -1. The 2 values will get dropped.| 
-| GEQ | check if the value on top of the stack is greater or equal than the value at stack index -1. The 2 values will get dropped.| 
+| EQ | check if the top two values on the stack are equal. Both values will get popped off the stack. | 
+| LT| check if the value on top of the stack is lower than the value at stack index -1. Both values will get popped off the stack. | 
+| GT | check if the value on top of the stack is greater than the value at stack index -1. Both values will get popped off the stack. | 
+| LEQ | check if the value on top of the stack is lower or equal than the value at stack index -1. Both values will get popped off the stack. | 
+| GEQ | check if the value on top of the stack is greater or equal than the value at stack index -1. Both values will get popped off the stack. | 
 | JMP | jump to a label. No return address will get stored.| 
 | JZ | jump to a label if the zeroflag is set to true. No return address will get stored and the zeroflag reset to false.| 
 | JNZ | jump to a label if the zeroflag is set to false. No return address will get stored and the zeroflag reset to false.| 
