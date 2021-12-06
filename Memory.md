@@ -53,7 +53,7 @@ push 1 ; location
 puts
 ```
 
-But you dont want this. To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. 
+But you dont want this. To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. See section `Interrupts` for more information.
 
 ``` Assembly
 int 2 ; interrupt 2 set r/w mode to 4 bytes (Integer).
