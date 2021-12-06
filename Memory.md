@@ -41,7 +41,7 @@ which is 192 and not 1984. This is because an integer needs 4 bytes in memory an
 00001: 0xc0 0x07 0x00 0x00
 ```
 
-So if you want to store an integer which has 4 bytes you would have to store each byte separately in the correct endian order. 
+To store an integer which has 4 bytes you would have to store each byte separately in the correct endian order. 
 
 ``` Assembly
 push 0x00
@@ -53,13 +53,14 @@ push 1 ; location
 puts
 ```
 
-To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. 
+But you dont want this. To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. 
 
 ``` Assembly
-int 2 ; interrupt 2 set r/w mode to 4 bytes.
+int 2 ; interrupt 2 set r/w mode to 4 bytes (Integer).
+
 push 1984
 push 1 ; count
 push 1 ; location
 puts
-int 1 ; set r/w mode back to 1 byte
+int 1 ; set r/w mode back to 1 byte (Char)
 ```
