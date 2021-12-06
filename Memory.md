@@ -18,7 +18,11 @@ which is 192 and not 1984. 3 bytes got lost. This is because we tried to store a
 0xc0 0x07 0x00 0x00
 ```
 
-To store an integer which has 4 bytes you would have to store each byte separately in the correct endian order but we dont want that, right? To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. 
+To store an integer which has 4 bytes you would have to store each byte separately in the correct endian order but we dont want that, right? 
+
+#### R/W Mode
+
+To overcome this trouble you can define the behavior how data is exchanged by using an interrupt call. 
 
 ```
 1   Char
