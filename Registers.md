@@ -10,4 +10,4 @@ By default, registers, the stack and immediate values as interpreted as Char (1 
 
 See section `Interrupts` for more information.
 
-If you want store Integer or Float values in memory it is very important to read the secion about memory and how to set the mode data is exchanged!
+If you want store Integer or Float values in memory it is very important to read the secion about `Memory` and how to set the mode data is exchanged!
