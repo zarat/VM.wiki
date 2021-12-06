@@ -9,7 +9,17 @@ instruction
 mov  ax   bx
 mov  cx   3
 ```
-The commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value on top of the stack is .. than the value at index 1. 
+
+Arithmetic commands `add`, `sub`, `mul`, `div` does store the result in the destination register. When doing arithmetic operations be aware of the `arithmetic mode` which defines the data type (bit length) of the operands (char, int, float). The `arithmetic mode` can be configured using an interrupt.
+
+```Assembly
+mov ax 1
+mov bx 2
+
+add ax bx
+```
+
+Comparison commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value on top of the stack is .. than the value at index 1. 
 
 ```Assembly
 push 1
