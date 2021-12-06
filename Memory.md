@@ -6,22 +6,13 @@ When exchanging data with memory it will be read/written as Char (1 byte). This 
 00001: 0x01 0x02 0x03
 ```
 
-If you want to store a number in memory which is greater then 255 you would get into trouble.
-
-``` Assembly
-push 1984
-push 1
-push 1
-puts
-```
-
-The memory would look like
+If you want to store a number in memory which is greater then 255 you would get into trouble. For e.g using 1984 - when you store it as Char the memory would look like
 
 ```
 00001: 0xc0
 ```
 
-which is 192 and not 1984. This is because we tried to store an Integer (4 bytes) into a range of a Char (1 byte) and 3 bytes get lost. An Integer 1984 would look like
+which is 192 and not 1984. 3 bytes got lost. This is because we tried to store an Integer (4 bytes) into a range of a Char (1 byte). An Integer 1984 would look like
 
 ```
 00001: 0xc0 0x07 0x00 0x00
