@@ -62,5 +62,6 @@ push 1984
 push 1 ; count
 push 1 ; location
 puts
+
 int 1 ; set r/w mode back to 1 byte (Char)
 ```
