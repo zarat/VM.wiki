@@ -2,11 +2,7 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/cpu.png?raw=true)
 
-**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! 
-
-![](https://github.com/zarat/vm/blob/main/wikiimages/char_int_float_representation.png?raw=true)
-
-When you want to print `1984` as number you will get into trouble.
+**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! A byte can only hold values between -127 and 127. When you want to print `1984` as number you will get into trouble.
 
 ```Assembly
 push 1984
