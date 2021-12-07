@@ -28,7 +28,11 @@ print
 ; result: -100
 ```
 
-This is because `1984` does not fit into a single byte which can only hold up to 255 values. So only the last byte will be processed. If you want to use larger numbers or floating point values (4 byte) you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
+This is because `1984` does not fit into a single byte which can only hold up to 255 values.
+
+![](https://github.com/zarat/vm/blob/main/wikiimages/char_int_float_representation.png?raw=true)
+
+If you want to use larger numbers or floating point values (4 byte) you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
