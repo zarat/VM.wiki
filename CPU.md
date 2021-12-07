@@ -23,5 +23,3 @@ int 9   ; ARITH_CHAR <-- default
 int 10  ; ARITH_INT
 int 11  ; ARITH_FLOAT
 ```
-
-![](https://github.com/zarat/vm/blob/main/wikiimages/rw.png?raw=true)
