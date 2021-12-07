@@ -20,6 +20,8 @@ add ax 1
 push ax
 push 'd'
 print
+
+; result: -63
 ```
 
 So when you store `1984` into a register you will get a wrong result when you do calculations because `1984` does not fit into a single byte. If you want to use larger numbers or even floating point values (4 byte) for calculations you have to set the desired `arithmetic mode`. 
