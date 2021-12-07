@@ -1,6 +1,8 @@
-Currently there are 14 registers each with a size of 4 bytes and a stack with also 4 bytes for each index. but **by default registers are interpreted as Char (1 byte)** even tough they are 4 bytes.
+Currently there are 14 registers each with a size of 4 bytes and a stack with also 4 bytes for each index.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/cpu.png?raw=true)
+
+**By default when you do arithmetic operations registers are interpreted as Char (1 byte)** even tough they are 4 bytes! So when you store `1984` into a register and 1 into another you will get a wrong result when you add them together.
 
 ## Registers 
 
