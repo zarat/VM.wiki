@@ -10,7 +10,7 @@ mov  ax   bx
 mov  cx   3
 ```
 
-Arithmetic commands `add`, `sub`, `mul`, `div` does store the result in the destination register. When doing arithmetic operations be aware of the `arithmetic mode` which defines the data type (bit length) of the operands (char, int, float). The `arithmetic mode` can be configured using an interrupt. See section `Interrupts` for more information.
+Arithmetic commands `add`, `sub`, `mul`, `div` does store the result in the destination register. When doing arithmetic operations be aware of the `arithmetic mode` which defines the data type (bit length) of the operands (char, int, float). The `arithmetic mode` can be configured using an interrupt. See section `CPU` for more information.
 
 ```Assembly
 mov ax 1
