@@ -6,7 +6,7 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/char_int_float_representation.png?raw=true)
 
-So when you want to print `1984` as number it wont work.
+When you want to print `1984` as number you will get into trouble.
 
 ```Assembly
 push 1984
@@ -16,7 +16,7 @@ print
 ; result: -64
 ```
 
-Also when you do calculations this will cause trouble.
+Also when you do calculations it wont work as expected.
 
 ```Assembly
 mov ax 1984
