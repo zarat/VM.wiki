@@ -32,7 +32,9 @@ print
 ; result: -2
 ```
 
-This is because `128` does not fit into a single byte and of cource `254` does not either. If you want to use larger numbers or floating point values (4 byte) you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
+This is because `128` does not fit into a single byte and of cource `254` does not either. But you want to use larger numbers or floating point values (4 byte) don't you? 
+
+You have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
