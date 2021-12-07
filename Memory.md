@@ -8,3 +8,5 @@ int 2 ; RW_INT / RW_FLOAT
 ```
 
 See section `Interrupts` for more information.
+
+![](https://github.com/zarat/vm/blob/main/wikiimages/rw.png?raw=true)
