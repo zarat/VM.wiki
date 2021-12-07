@@ -7,7 +7,7 @@ This is important because a byte can hold 255 different values which is enough f
 By modifying the `arithmetic mode` you can interpret registers and values on the stack as Char (1 byte), Integer (4 bytes) or Float (4 bytes). You just have to call the desired interrupt call listed below.
 
 ```
-int 9   ; ARITH_CHAR
+int 9   ; ARITH_CHAR <-- default
 int 10  ; ARITH_INT
 int 11  ; ARITH_FLOAT
 ```
