@@ -2,7 +2,11 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/cpu.png?raw=true)
 
-**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! So when you want to print `1984` as number it wont work.
+**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! 
+
+![](https://github.com/zarat/vm/blob/main/wikiimages/char_int_float_representation.png?raw=true)
+
+So when you want to print `1984` as number it wont work.
 
 ```Assembly
 push 1984
@@ -28,11 +32,7 @@ print
 ; result: -100
 ```
 
-This is because `1984` does not fit into a single byte which can only hold up to 255 values.
-
-![](https://github.com/zarat/vm/blob/main/wikiimages/char_int_float_representation.png?raw=true)
-
-If you want to use larger numbers or floating point values (4 byte) you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
+This is because `1984` does not fit into a single byte which can only hold up to 255 values. If you want to use larger numbers or floating point values (4 byte) you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
