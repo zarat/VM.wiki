@@ -2,7 +2,7 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/cpu.png?raw=true)
 
-**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! A byte can only hold up to 255 values and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is positive or negative. 
+**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! A byte can only hold up to 255 values and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/int_hex_bin.png?raw=true)
 
