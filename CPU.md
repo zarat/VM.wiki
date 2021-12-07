@@ -15,8 +15,8 @@ print
 Also when you do calculations it wont work as expected.
 
 ```Assembly
-mov ax 1984
-mov bx 2012
+mov ax 127
+mov bx 127
 
 mov cx ax
 add cx bx
@@ -25,10 +25,10 @@ ldr cx
 push 'd'
 print
 
-; result: -100
+; result: -2
 ```
 
-This is because `1984` does not fit into a single byte which can only hold values between -127 and 127. If you want to use larger numbers or floating point values (4 byte) you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
+This is because `128` does not fit into a single byte and of cource `254` does not either. If you want to use larger numbers or floating point values (4 byte) you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
