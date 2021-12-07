@@ -65,9 +65,9 @@ The memory would look like
 
 ```
 MEMORY DUMP # # # # # # # # # # # # # # # # # # # # # # # #
-[ 1 ] 0x41
-[ 2 ] 0x41 0x00 0x00 0x00
-[ 3 ] 0x00 0x00 0x82 0x42
+[ 1 ] 0x41 <- char 41
+[ 2 ] 0x41 0x00 0x00 0x00 <- integer 41
+[ 3 ] 0x00 0x00 0x82 0x42 <- float 41.0
 Virtual addresses: 3, Stored data: 9 (bytes)
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
 ```
