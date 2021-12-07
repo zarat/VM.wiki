@@ -2,8 +2,6 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/cpu.png?raw=true)
 
-## Arithmetic mode
-
 **By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! So when you want to print `1984` as number it wont work.
 
 ```Assembly
