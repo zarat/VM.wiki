@@ -2,13 +2,9 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/cpu.png?raw=true)
 
-**By default when you do arithmetic operations registers are interpreted as Char (1 byte)** even tough they are 4 bytes! So when you store `1984` into a register you will get a wrong result when you do calculations because `1984` does not fit into a single byte. Using the `arithmetic mode` you can define how registers are interpreted when you use them to calculate results.
+**By default when you do arithmetic operations registers are interpreted as Char (1 byte)** even tough they are 4 bytes! So when you store `1984` into a register you will get a wrong result when you do calculations because `1984` does not fit into a single byte. Using the `arithmetic mode` you can define how registers are interpreted. If you want to use larger numbers or even floating point values (4 byte) for calculations you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
-
-## Arithmetic mode
-
-If you want to use larger numbers or even floating point values (4 byte) for calculations you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ```
 int 9   ; ARITH_CHAR <-- default
