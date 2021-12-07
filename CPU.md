@@ -24,7 +24,7 @@ print
 ; result: -63
 ```
 
-So when you store `1984` into a register you will get a wrong result when you do calculations because `1984` does not fit into a single byte. If you want to use larger numbers or even floating point values (4 byte) for calculations you have to set the desired `arithmetic mode`. 
+This is because `1984` does not fit into a single byte which can hold up to 255 values. If you want to use larger numbers or even floating point values (4 byte) you have to set the desired `arithmetic mode`. 
 
 The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
