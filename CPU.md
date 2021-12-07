@@ -1,4 +1,4 @@
-### Registers
+## Registers
 
 Currently there is a total of 14 registers. AX - DX and R1 - R10. Each register has a size of 32 bit (4 bytes) but **by default, registers and values on the stack get interpreted as Char (1 byte)** even tough they are 4 bytes. 
 
@@ -12,7 +12,7 @@ int 11  ; ARITH_FLOAT
 
 The arithmetic mode affects arithmetic instructions `add`, `sub`, `mul`, `div`.
 
-### Stack
+## Stack
 
 Each value on the stack has a size of 32 bit (4 byte).
 
