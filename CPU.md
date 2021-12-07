@@ -14,14 +14,10 @@ The arithmetic mode affects arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ## Stack
 
-Each value on the stack has a size of 32 bit (4 byte).
-
-By default, the stack, registers and immediate values as interpreted as Char (1 byte). A byte can hold 255 different values which is enough for characters but if you want to use Integer or Float values (4 byte) you have to set the desired arithmetic mode using an interrupt call.
+Each value on the stack has a size of 32 bit (4 byte) but **by default a value on the stack is interpreted as Char (1 byte). A byte can hold 255 different values which is enough for characters but if you want to use Integer or Float values (4 byte) you have to set the desired arithmetic mode using an interrupt call.
 
 ```
-9   Char
-10  Integer
-11  Float
+int 9   ; ARITH_CHAR <-- default
+int 10  ; ARITH_INT
+int 11  ; ARITH_FLOAT
 ```
-
-See section `Interrupts` for more information.
