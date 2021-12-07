@@ -4,9 +4,9 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 **By default when you do arithmetic operations registers are interpreted as Char (1 byte)** even tough they are 4 bytes! So when you store `255` into a register you will get a wrong result when you add `255` because `510` does not fit into a single byte.
 
-## Registers 
+## Arithmetic mode
 
-This is important because a byte can hold 255 different values which is enough for characters but if you want to use larger numbers or even floating point values (4 byte) for calculations you have to set the desired `arithmetic mode` using one of the interrupt calls listed below.
+If you want to use larger numbers or even floating point values (4 byte) for calculations you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ```
 int 9   ; ARITH_CHAR <-- default
@@ -15,8 +15,6 @@ int 11  ; ARITH_FLOAT
 ```
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
-
-The arithmetic mode affects arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ## Stack
 
