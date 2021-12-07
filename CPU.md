@@ -24,19 +24,19 @@ print
 ; result: -63
 ```
 
-This is because `1984` does not fit into a single byte which can hold up to 255 values. If you want to use larger numbers or even floating point values (4 byte) you have to set the desired `arithmetic mode`. 
-
-The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
+This is because `1984` does not fit into a single byte which can only hold up to 255 values. If you want to use larger numbers or floating point values (4 byte) you have to set the desired `arithmetic mode`. The arithmetic mode affects only arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
-The available modes are:
+Available modes are:
 
 ```
 int 9   ; ARITH_CHAR <-- default
 int 10  ; ARITH_INT
 int 11  ; ARITH_FLOAT
 ```
+
+Some examples
 
 ```Assembly
 ; Using arithmetic modes
