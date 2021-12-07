@@ -4,7 +4,25 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 ## Arithmetic mode
 
-**By default when you do arithmetic operations registers are interpreted as Char (1 byte)** even tough they are 4 bytes! 
+**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! So when you want to print `1984` as number it wont work.
+
+```Assembly
+push 1984
+push 'd'
+print
+
+; result: -64
+```
+
+Also when you do calculations this will cause trouble.
+
+```Assembly
+mov ax 1984
+add ax 1
+push ax
+push 'd'
+print
+```
 
 So when you store `1984` into a register you will get a wrong result when you do calculations because `1984` does not fit into a single byte. If you want to use larger numbers or even floating point values (4 byte) for calculations you have to set the desired `arithmetic mode`. 
 
