@@ -17,10 +17,10 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | DIV | divide dst register by src register or a value. This instruction is affected by `arithmetic mode`. | 
 | MOD | get the modulo of dst register divided by the src register into dst register. | 
 | EQ | check if the top two values on the stack are equal. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
-| LT| check if the value on top of the stack is lower than the value at stack index -1. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
-| GT | check if the value on top of the stack is greater than the value at stack index -1. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
-| LEQ | check if the value on top of the stack is lower or equal than the value at stack index -1. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
-| GEQ | check if the value on top of the stack is greater or equal than the value at stack index -1. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
+| LT| check if the value on top of the stack is lower than the value below. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
+| GT | check if the value on top of the stack is greater than the value below. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
+| LEQ | check if the value on top of the stack is lower or equal than the value below. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
+| GEQ | check if the value on top of the stack is greater or equal than the value below. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
 | JMP | jump to a label. No return address will get stored.| 
 | JZ | jump to a label if the `zeroflag` is set to `true`. No return address will get stored and the `zeroflag` reset to `false`.| 
 | JNZ | jump to a label if the `zeroflag` is set to `false`. No return address will get stored and the `zeroflag` reset to `false`.| 
