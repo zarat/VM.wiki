@@ -11,10 +11,10 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. By default memory is written byte by byte. If you want to write an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts or memory for more information on write memory data.| Testing |
 | LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| In progress |
 | STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| In progress |
-| ADD | add src register or value to dst register. | 
-| SUB | subtract src register or value from dst register. | 
-| MUL | multiply dst register times src register or a value. | 
-| DIV | divide dst register by src register or a value. | 
+| ADD | add src register or value to dst register. This instruction is affected by `arithmetic mode`. | 
+| SUB | subtract src register or value from dst register. This instruction is affected by `arithmetic mode`. | 
+| MUL | multiply dst register times src register or a value. This instruction is affected by `arithmetic mode`. | 
+| DIV | divide dst register by src register or a value. This instruction is affected by `arithmetic mode`. | 
 | MOD | get the modulo of dst register divided by the src register into dst register. | 
 | EQ | check if the top two values on the stack are equal. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
 | LT| check if the value on top of the stack is lower than the value at stack index -1. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
