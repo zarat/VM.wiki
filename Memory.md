@@ -4,6 +4,7 @@ When exchanging data with memory it will be interpreted as single bytes. This is
 int 1 ; RW_CHAR
 int 2 ; RW_INT / RW_FLOAT
 ```
+![](https://github.com/zarat/vm/blob/main/wikiimages/rw.png?raw=true)
 
 ```Assembly
 ; Using memory r/w modes
