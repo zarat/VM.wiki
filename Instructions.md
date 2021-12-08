@@ -21,8 +21,8 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | JZ | jump to a label if the `zeroflag` is set to `true`. No return address will get stored and the `zeroflag` reset to `false`.| 
 | JNZ | jump to a label if the `zeroflag` is set to `false`. No return address will get stored and the `zeroflag` reset to `false`.| 
 | RET | jump to the last storet return address.| 
-| PUTS | store the stack into memory. Data (in reverse order), length and location has to be on top of the stack. The top of the stack will be on position 0 in memory.| 
-| GETS | get data from memory onto the stack. The location has to be on the stack. The first position of the data will be on top of the stack.| 
+| PUTS | store the stack into memory. Data (in reverse order), length and location has to be on top of the stack. The top of the stack will be on position 0 in memory.| Testing |
+| GETS | get data from memory onto the stack. The location has to be on the stack. The first position of the data will be on top of the stack.| Testing | 
 | LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. By default memory is read byte by byte. If you want to read an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts and memory for more information on read memory data. | Testing |
 | STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. By default memory is written byte by byte. If you want to write an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts or memory for more information on write memory data.| Testing |
 | LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| In progress |
