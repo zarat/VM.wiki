@@ -25,8 +25,8 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | GETS | get data from memory onto the stack. The location has to be on the stack. The first position of the data will be on top of the stack.| Testing | 
 | LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. By default memory is read byte by byte. If you want to read an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts and memory for more information on read memory data. | Testing |
 | STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. By default memory is written byte by byte. If you want to write an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts or memory for more information on write memory data.| Testing |
-| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| In progress |
-| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| In progress |
+| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| Testing |
+| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| Testing |
 | PRINT | print the value on top of the stack to screen as integer. The value will get dropped.| 
 | PRINTC | print the value on top of the stack to screen as character. The value will get dropped.| 
 | READ | read a line from stdin into memory. The memory location has to be on top of the stack. A `0x00` will be appended to mark the end. | 
