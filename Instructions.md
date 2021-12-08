@@ -5,12 +5,6 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | MOV | move a value or a register into another register. The src register will be deleted. |
 | PUSH | push a register on top of the stack. The register will be set to 0. |
 | POP | pop a value off the stack into a register. The value will no longer be on top of the stack. |
-| LDR | load a register onto the stack. The value will remain in the register. | 
-| STR | load the top of the stack into a register. The value will remain on top of the stack. | 
-| LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. By default memory is read byte by byte. If you want to read an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts and memory for more information on read memory data. | Testing |
-| STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. By default memory is written byte by byte. If you want to write an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts or memory for more information on write memory data.| Testing |
-| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| In progress |
-| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| In progress |
 | ADD | add src register or value to dst register. This instruction is affected by `arithmetic mode`. | 
 | SUB | subtract src register or value from dst register. This instruction is affected by `arithmetic mode`. | 
 | MUL | multiply dst register times src register or a value. This instruction is affected by `arithmetic mode`. | 
@@ -25,6 +19,12 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | JZ | jump to a label if the `zeroflag` is set to `true`. No return address will get stored and the `zeroflag` reset to `false`.| 
 | JNZ | jump to a label if the `zeroflag` is set to `false`. No return address will get stored and the `zeroflag` reset to `false`.| 
 | RET | jump to the last storet return address.| 
+| LDR | load a register onto the stack. The value will remain in the register. | 
+| STR | load the top of the stack into a register. The value will remain on top of the stack. | 
+| LDM | load a value from memory onto the stack. location and position has to be on the stack. The value will remain in memory. By default memory is read byte by byte. If you want to read an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts and memory for more information on read memory data. | Testing |
+| STM | load the value on top of the stack into memory. value, location and position has to be on the stack. The value will remain on top of the stack. By default memory is written byte by byte. If you want to write an integer (4 bytes at once) you have to set rwmode to `RW_INT`. See the section interrupts or memory for more information on write memory data.| Testing |
+| LDMR | load a range of values from memory onto the stack. location and position has to be on the stack.| In progress |
+| STMR | store a range of values from the stack into memory. location, start and end has to be on the stack.| In progress |
 | PRINT | print the value on top of the stack to screen as integer. The value will get dropped.| 
 | PRINTC | print the value on top of the stack to screen as character. The value will get dropped.| 
 | READ | read a line from stdin into memory. The memory location has to be on top of the stack. A `0x00` will be appended to mark the end. | 
