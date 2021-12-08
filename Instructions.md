@@ -22,8 +22,8 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | LEQ | check if the value on top of the stack is lower or equal than the value at stack index -1. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
 | GEQ | check if the value on top of the stack is greater or equal than the value at stack index -1. If so, the zeroflag will be set to `true`. Both values will get popped off the stack. | 
 | JMP | jump to a label. No return address will get stored.| 
-| JZ | jump to a label if the zeroflag is set to `true`. No return address will get stored and the zeroflag reset to `false`.| 
-| JNZ | jump to a label if the zeroflag is set to `false`. No return address will get stored and the zeroflag reset to `false`.| 
+| JZ | jump to a label if the `zeroflag` is set to `true`. No return address will get stored and the `zeroflag` reset to `false`.| 
+| JNZ | jump to a label if the `zeroflag` is set to `false`. No return address will get stored and the `zeroflag` reset to `false`.| 
 | RET | jump to the last storet return address.| 
 | PRINT | print the value on top of the stack to screen as integer. The value will get dropped.| 
 | PRINTC | print the value on top of the stack to screen as character. The value will get dropped.| 
