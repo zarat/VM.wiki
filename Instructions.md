@@ -35,7 +35,7 @@ Remember: The syntax follows the Intel rules where you write the destination fir
 | CMP | compare 2 memory locations, Both locations has to be on top of the stack.| Testing |
 | PRC | execute a system command and store the result in memory.| Testing |
 | SI | store the current stack index into a register.| 
-| INC | increment a register.| 
-| DEC | decrement a register.| 
+| INC | increment a register. This instruction is affected by `arithmetic mode`. | 
+| DEC | decrement a register. This instruction is affected by `arithmetic mode`. | 
 | CALL | call a label. The return address will get stored for the next call to return.| 
 | INT | interrupt call. See the menu interrupts for more information. | Testing |
