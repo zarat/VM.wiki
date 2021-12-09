@@ -12,7 +12,7 @@ mov  cx   3
 
 You will find a list of available instructions in the section `Instructions`. Arithmetic instructions `add`, `sub`, `mul`, `div` does store the result in the destination register. 
 
-**Important** When doing arithmetic operations be aware of the `arithmetic mode` which defines the data type (bit length) of the operands (char, int, float). See section CPU/[Arithmetic mode](https://github.com/zarat/vm/wiki/CPU#arithmetic-mode) for more information.
+**Important** When doing arithmetic operations be aware of the `arithmetic mode` which defines the data type (bit length) of the operands (char, int, float). See section `Arithmetic mode` under `CPU` for more information.
 
 Comparison commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value on top of the stack is .. than the value at index 1. 
 
