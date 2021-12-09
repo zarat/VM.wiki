@@ -2,11 +2,36 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/cpu.png?raw=true)
 
+```Assembly
+mov ax 1984
+```
+
+The registers would look like
+
+```
+AX:     00000000.00000000.00000111.11000000 0x000007c0 1984
+BX:     00000000.00000000.00000000.00000000 0x00000000 0
+CX:     00000000.00000000.00000000.00000000 0x00000000 0
+DX:     00000000.00000000.00000000.00000000 0x00000000 0
+
+R1:     00000000.00000000.00000000.00000000 0x00000000 0
+R2:     00000000.00000000.00000000.00000000 0x00000000 0
+R3:     00000000.00000000.00000000.00000000 0x00000000 0
+R4:     00000000.00000000.00000000.00000000 0x00000000 0
+R5:     00000000.00000000.00000000.00000000 0x00000000 0
+
+R6:     00000000.00000000.00000000.00000000 0x00000000 0
+R7:     00000000.00000000.00000000.00000000 0x00000000 0
+R8:     00000000.00000000.00000000.00000000 0x00000000 0
+R9:     00000000.00000000.00000000.00000000 0x00000000 0
+R10:    00000000.00000000.00000000.00000000 0x00000000 0
+```
+
+But be aware:
+
+**When doing calculations, by default values are interpreted as Char (1 byte)**
+
 #### Arithmetic
-
-We know every value on the stack or in a register has 4 bytes. But be aware:
-
-**When doing calculations, by default registers and data on the stack are interpreted as Char (1 byte)**
 
 A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
 
