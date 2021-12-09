@@ -32,7 +32,7 @@ print
 ; result: -2
 ```
 
-This is because `128` does not fit into a single byte and of cource `254` does not either. But we want to use larger numbers and also floating point values don't we? We can do so by defining the desired `arithmetic mode`. The arithmetic mode determines if values are interpreted as Char, Integer or Float and affects  arithmetic instructions `add`, `sub`, `mul`, `div`.
+This is because `128` does not fit into a single byte and of cource `254` does not either. But we want to use larger numbers and also floating point values don't we? We can do so by defining the desired `arithmetic mode`. The arithmetic mode determines if values are interpreted as Char (1 byte), Integer (4 bytes) or Float (4 bytes) and affects  arithmetic instructions `add`, `sub`, `mul`, `div`. A double precision value needs 4 bytes to fit in. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
