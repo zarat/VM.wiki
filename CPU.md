@@ -1,12 +1,14 @@
-Currently there are 14 registers each with a size of 4 bytes and a stack with also 4 bytes for each index.
+Currently there are 14 registers each with a size of 4 bytes and a stack with also 4 bytes for each element.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/cpu.png?raw=true)
 
-**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are 4 bytes! A byte can only hold up to 255 values and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
+#### Arithmetic
+
+We know every value on the stack or in a register has 4 bytes. A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/int_hex_bin.png?raw=true)
 
-When you want to print numbers greater than 127 or lower than -127 you will get into trouble.
+**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are Integer (4 bytes)! When you want to print numbers greater than 127 or lower than -127 you will get into trouble.
 
 ```Assembly
 push 128
@@ -32,7 +34,9 @@ print
 ; result: -2
 ```
 
-This is because `128` does not fit into a single byte and of cource `254` does not either. But we want to use larger numbers and also floating point values don't we? We can do so by defining the desired `arithmetic mode`. The arithmetic mode determines if values are interpreted as Char (1 byte), Integer (4 bytes) or Float (4 bytes) and affects  arithmetic instructions `add`, `sub`, `mul`, `div`. 
+In C and other programming languages numbers are stored in multiple bytes to increase the range of possible values. In 32 bit (4 bytes) we can store values from `-2147483647` up to `2147483647` or from `0` up to `4294967295`. 
+
+But we want to use larger numbers and also floating point values don't we? We can do so by defining the desired `arithmetic mode`. The arithmetic mode determines if values are interpreted as Char (1 byte), Integer (4 bytes) or Float (4 bytes) and affects  arithmetic instructions `add`, `sub`, `mul`, `div`. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
