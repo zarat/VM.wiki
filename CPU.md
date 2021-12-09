@@ -4,7 +4,11 @@ Currently there are 14 registers each with a size of 4 bytes and a stack with al
 
 #### Arithmetic
 
-We know every value on the stack or in a register has 4 bytes. A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
+We know every value on the stack or in a register has 4 bytes. But be aware:
+
+**By default registers and data on the stack are interpreted as Char (1 byte)**
+
+So by default even tough there are 4 bytes by default only the lowest byte will be processed. A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/int_hex_bin.png?raw=true)
 
