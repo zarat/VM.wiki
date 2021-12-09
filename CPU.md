@@ -9,85 +9,48 @@ mov ax 1984
 The registers would look like
 
 ```
+;       binary                              hex        dec
 AX:     00000000.00000000.00000111.11000000 0x000007c0 1984
-BX:     00000000.00000000.00000000.00000000 0x00000000 0
-CX:     00000000.00000000.00000000.00000000 0x00000000 0
-DX:     00000000.00000000.00000000.00000000 0x00000000 0
-
-R1:     00000000.00000000.00000000.00000000 0x00000000 0
-R2:     00000000.00000000.00000000.00000000 0x00000000 0
-R3:     00000000.00000000.00000000.00000000 0x00000000 0
-R4:     00000000.00000000.00000000.00000000 0x00000000 0
-R5:     00000000.00000000.00000000.00000000 0x00000000 0
-
-R6:     00000000.00000000.00000000.00000000 0x00000000 0
-R7:     00000000.00000000.00000000.00000000 0x00000000 0
-R8:     00000000.00000000.00000000.00000000 0x00000000 0
-R9:     00000000.00000000.00000000.00000000 0x00000000 0
-R10:    00000000.00000000.00000000.00000000 0x00000000 0
 ```
 
-But be aware:
+In C and other programming languages numbers are stored in multiple bytes to increase the range of possible values. In 32 bit (4 bytes) we can store values from `-2147483647` up to `2147483647` or from `0` up to `4294967295`.
+
+Thats why registers has 4 bytes. But be aware:
 
 **When doing calculations, by default values are interpreted as Char (1 byte)**
 
 ```Assembly
 mov ax 1984
-add ax 1984
+mov bx 1984
+mov cx ax
+add cx bx
 ```
 
 would lead to wrong results.
 
 ```
-AX:     00000000.00000000.00000111.10000101 0x00000785 1925
-BX:     00000000.00000000.00000000.00000000 0x00000000 0
-CX:     00000000.00000000.00000000.00000000 0x00000000 0
-DX:     00000000.00000000.00000000.00000000 0x00000000 0
-
-R1:     00000000.00000000.00000000.00000000 0x00000000 0
-R2:     00000000.00000000.00000000.00000000 0x00000000 0
-R3:     00000000.00000000.00000000.00000000 0x00000000 0
-R4:     00000000.00000000.00000000.00000000 0x00000000 0
-R5:     00000000.00000000.00000000.00000000 0x00000000 0
-
-R6:     00000000.00000000.00000000.00000000 0x00000000 0
-R7:     00000000.00000000.00000000.00000000 0x00000000 0
-R8:     00000000.00000000.00000000.00000000 0x00000000 0
-R9:     00000000.00000000.00000000.00000000 0x00000000 0
-R10:    00000000.00000000.00000000.00000000 0x00000000 0
+;       binary                              hex        dec
+AX:     00000000.00000000.00000111.11000000 0x000007c0 1984
+BX:     00000000.00000000.00000111.11000000 0x000007c0 1984
+CX:     00000000.00000000.00000111.10000000 0x00000780 1920
 ```
+
+This is because as you can see in the binary representation in ther 3. byte of ax, bx and cx there are 1's but they was ignored. Only the last bytes of ax and bx was added together.
+
+```
+11000000 -64
+11000000 -64
+--------
+10000000 -128
+```
+
+This applies to all arithmetic instructions (calculations) like `add`, `sub`, `mul`, `div`. To use the value in all 4 bytes you can set the `arithmetic mode` which defines how values are interpreted when using such arithmetic instructions.
 
 #### Arithmetic
 
 A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/int_hex_bin.png?raw=true)
-
-**By default registers and data on the stack are interpreted as Char (1 byte)** even tough they are Integer (4 bytes)! When you want to print numbers greater than 127 or lower than -127 you will get into trouble.
-
-```Assembly
-push 128
-push 'd'
-print
-
-; result: -128
-```
-
-Also when you do calculations it wont work as expected.
-
-```Assembly
-mov ax 127
-mov bx 127
-
-mov cx ax
-add cx bx
-
-ldr cx
-push 'd'
-print
-
-; result: -2
-```
 
 In C and other programming languages numbers are stored in multiple bytes to increase the range of possible values. In 32 bit (4 bytes) we can store values from `-2147483647` up to `2147483647` or from `0` up to `4294967295`. 
 
