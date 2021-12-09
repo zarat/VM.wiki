@@ -21,9 +21,9 @@ add ax bx
 Comparison commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value on top of the stack is .. than the value at index 1. 
 
 ```Assembly
-push 1
-push 2    ; top of the stack
-gt        ; 2 > 1 -> true
+push 1    
+push 2    ; last pushed element is on top of the stack
+gt        ; 2 > 1 == true
 jz label  ; 'gt' resolve to true so jz will fire
 ```
 
