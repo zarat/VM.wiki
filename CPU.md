@@ -19,7 +19,7 @@ Thats why registers has 4 bytes. But be aware:
 
 **When doing calculations, by default values are interpreted as Char (1 byte)**
 
-A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. So in ganges fom `-127` up to `127`. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
+A byte usually consists of 8 bits which means it han hold values up to `255` values. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. That left a range from `-127` up to `127`. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/int_hex_bin.png?raw=true)
 
