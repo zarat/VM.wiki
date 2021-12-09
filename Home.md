@@ -10,7 +10,9 @@ mov  ax   bx
 mov  cx   3
 ```
 
-You will find a list of available instructions in the section `Instructions`. Arithmetic instructions `add`, `sub`, `mul`, `div` does store the result in the destination register. When doing arithmetic operations be aware of the `arithmetic mode` which defines the data type (bit length) of the operands (char, int, float). See section `CPU` for more information.
+You will find a list of available instructions in the section `Instructions`. Arithmetic instructions `add`, `sub`, `mul`, `div` does store the result in the destination register. 
+
+**Important** When doing arithmetic operations be aware of the `arithmetic mode` which defines the data type (bit length) of the operands (char, int, float). See section `CPU` for more information.
 
 Comparison commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value on top of the stack is .. than the value at index 1. 
 
