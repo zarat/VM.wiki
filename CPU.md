@@ -48,7 +48,7 @@ This is because as you can see in the binary representation in ther 3. byte of a
 10000000 -128
 ```
 
-To use the value in all 4 bytes you can set the `arithmetic mode` which defines how values are interpreted when using such arithmetic instructions. The arithmetic mode determines if values are interpreted as Char (1 byte), Integer (4 bytes) or Float (4 bytes) and affects arithmetic instructions `add`, `sub`, `mul`, `div`. 
+To use the value in all 4 bytes you can set the `arithmetic mode` which defines how values are interpreted when using such arithmetic instructions. The arithmetic mode determines if values are interpreted as Char (1 byte), Integer (4 bytes) or Float (4 bytes) and affects arithmetic instructions `add`, `sub`, `mul`, `div`.
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
