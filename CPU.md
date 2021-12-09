@@ -13,7 +13,7 @@ The registers would look like
 AX:     00000000.00000000.00000111.11000000 0x000007c0 1984
 ```
 
-In C and other programming languages numbers are stored in multiple bytes to increase the range of possible values. In 32 bit (4 bytes) we can store values from `-2147483647` up to `2147483647` or from `0` up to `4294967295`.
+In C and other programming languages numbers are stored in multiple bytes to increase the range of possible values. In 32 bit (4 bytes) we can store values from `-2147483647` up to `2147483647`.
 
 Thats why registers has 4 bytes. But be aware:
 
