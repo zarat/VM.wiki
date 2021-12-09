@@ -19,7 +19,7 @@ Thats why registers has 4 bytes. But be aware:
 
 **When doing calculations, by default values are interpreted as Char (1 byte)**
 
-A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
+A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. So in ganges fom `-127` up to `127`. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/int_hex_bin.png?raw=true)
 
@@ -48,17 +48,7 @@ This is because as you can see in the binary representation in ther 3. byte of a
 10000000 -128
 ```
 
-This applies to all arithmetic instructions (calculations) like `add`, `sub`, `mul`, `div`. To use the value in all 4 bytes you can set the `arithmetic mode` which defines how values are interpreted when using such arithmetic instructions.
-
-#### Arithmetic
-
-A byte usually consists of 8 bits which means it han hold values up to `255`. This is not very much and because we also want to use negative numbers we can only use 7 bits of the byte because the last bit determines if it is signed or not. A 0 at the sign bit will indicate a positive, a 1 indicates a negative value. 
-
-![](https://github.com/zarat/vm/blob/main/wikiimages/int_hex_bin.png?raw=true)
-
-In C and other programming languages numbers are stored in multiple bytes to increase the range of possible values. In 32 bit (4 bytes) we can store values from `-2147483647` up to `2147483647` or from `0` up to `4294967295`. 
-
-But we want to use larger numbers and also floating point values don't we? We can do so by defining the desired `arithmetic mode`. The arithmetic mode determines if values are interpreted as Char (1 byte), Integer (4 bytes) or Float (4 bytes) and affects  arithmetic instructions `add`, `sub`, `mul`, `div`. 
+To use the value in all 4 bytes you can set the `arithmetic mode` which defines how values are interpreted when using such arithmetic instructions. The arithmetic mode determines if values are interpreted as Char (1 byte), Integer (4 bytes) or Float (4 bytes) and affects arithmetic instructions `add`, `sub`, `mul`, `div`. 
 
 ![](https://github.com/zarat/vm/blob/main/wikiimages/arith.png?raw=true)
 
