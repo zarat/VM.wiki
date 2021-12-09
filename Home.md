@@ -12,12 +12,6 @@ mov  cx   3
 
 Arithmetic instructions `add`, `sub`, `mul`, `div` does store the result in the destination register. When doing arithmetic operations be aware of the `arithmetic mode` which defines the data type (bit length) of the operands (char, int, float). See section `CPU` for more information.
 
-```Assembly
-mov ax 1
-mov bx 2
-add ax bx
-```
-
 Comparison commands `eq`, `lt`, `gt`, `leq`, `geq` checks if the value on top of the stack is .. than the value at index 1. 
 
 ```Assembly
