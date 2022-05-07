@@ -139,7 +139,7 @@ zeroflag: 0
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
 ```
 
-After inttest the memory look like
+After inttest the registers look like
 
 ```
 REGISTERS # # # # # # # # # # # # # # # # # # # # # # # # #
@@ -164,7 +164,7 @@ zeroflag: 0
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
 ```
 
-and after floattest the memory look like
+and after floattest the registers look like
 
 ```
 REGISTERS # # # # # # # # # # # # # # # # # # # # # # # # #
