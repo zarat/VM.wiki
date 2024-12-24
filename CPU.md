@@ -108,7 +108,7 @@ floattest:
     add r8 r6
     div r8 r7
     ; print
-    ldr r9 push 'f' print push 10 printc
+    ldr r8 push 'f' print push 10 printc
     ret
  
 end:
